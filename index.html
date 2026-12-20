@@ -1319,7 +1319,7 @@ if(home){
 const symbols={star:'burst',sun:'star',ribbon:'waves',flower:'petals'};
 for (const track of tracks) {
  const col=document.createElement('div');col.className='col';
- for(const value of track){
+ for(const value of track.filter(value=>byId[value])){
 
   const item=byId[value],cell=document.createElement(item?'button':'div');
   if(item){
